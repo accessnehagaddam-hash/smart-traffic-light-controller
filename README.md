@@ -10,7 +10,7 @@ for two roads using Verilog HDL.
 - Icarus Verilog
 
 ## Project Status
-In progress.
+**Project Status:** Completed – Design and simulation verified using EDA Playground.
 
 ## Future Improvements
 - Vehicle detection
