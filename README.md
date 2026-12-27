@@ -17,3 +17,6 @@ In progress.
 - Adaptive green light timing
 # Simulation
 [View and run the project on EDA Playground](https://edaplayground.com/x/w5dB)
+## Simulation Waveform
+
+![Traffic Light Controller Waveform](Screenshot%202026-12-27%20141431.png)
