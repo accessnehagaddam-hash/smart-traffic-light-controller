@@ -15,3 +15,5 @@ In progress.
 ## Future Improvements
 - Vehicle detection
 - Adaptive green light timing
+# Simulation
+[View and run the project on EDA Playground](https://edaplayground.com/x/w5dB)
